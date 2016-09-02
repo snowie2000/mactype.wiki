@@ -5,7 +5,7 @@ This parameter meant to fix the problem that some programs mistakenly clipped bo
 Here is the principle:
 
 Windows cleartype can generate a clipbox for every letter which indicates the exact rect of that letter. 
-Some programs (like java, chrome), they have their graphic render engines, need to cache the bitmap of letter cleartype generated, in order to accelerate their render speed. To save memory the cache consumed, they will create bitmap with exactly the same size cleartype provided.
+Some programs (like java, chrome which have their graphic render engines) need to cache the bitmap of letter cleartype generated, in order to accelerate their render speed. To save memory the cache consumes, they will create bitmaps with exactly the same size cleartype provided.
 
 As you can see, MacType/freetype often provides text result that is a bit larger than cleartype. This is generally because freetype tend to use alpha pixels to make font shape as designed as possible while cleartype always do pixel snap without alpha. Thus the letter mactype generated won't fit to that clipbox cleartype generated, but fortunately, it is most likely only 1px larger.
 
