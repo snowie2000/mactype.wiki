@@ -1,5 +1,3 @@
-# DirectWrite
-
 Directwrite tweak support toggle. Enable this toggle to make options in Directwrite section valid.
 
 ***
