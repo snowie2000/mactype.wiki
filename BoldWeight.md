@@ -6,6 +6,6 @@ This options has nothing to do with regular style font. To embolden regular font
 
 ***
 Possible values:
--32 ~ 32: If you set a negative value to it, you will get a thinner font than standard.
+* -32 ~ 32: If you set a negative value to it, you will get a thinner font than standard.
 ***
 Default: 0
