@@ -1,5 +1,3 @@
-# HintSmallFont
-
 Only apply embedded font hinting when font size is below 12pt
 ***
 Possible values:
