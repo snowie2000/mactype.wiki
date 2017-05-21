@@ -1,4 +1,4 @@
-Maximum size that MacType will interpret.
+Maximum size that MacType will intercept.
 
 When font size is large enough, there is really no noticeable difference between ClearType and MacType. 
 
