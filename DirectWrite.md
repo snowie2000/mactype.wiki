@@ -4,7 +4,7 @@ Directwrite tweak support toggle. Enable this toggle to make options in Directwr
 
 ***
 Possible values:
-* 0. disable
-* 1. enable
+* 0=disable
+* 1=enable
 ***
 Default: 0
