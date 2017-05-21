@@ -9,4 +9,4 @@ possible values:
 * 3: use freetype light autohinter to generate hinting. This options must be used together with "AntiAliasMode" light mode, or it will behave the same as normal autohinter.
 
 ***
-default: 1
+Default: 1
