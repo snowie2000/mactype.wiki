@@ -1,5 +1,10 @@
 Maximum size that MacType will interpret.
-When font size is large enough, there is really no noticeable difference between ClearType and MacType. But due to the reason that ClearType works in kernel mode, it has better efficiency than MacType. It is recommended to only enable MacType for small/middle sized font.
+
+When font size is large enough, there is really no noticeable difference between ClearType and MacType. 
+
+But due to the reason that ClearType works in kernel mode, it has better efficiency than MacType. 
+
+It is recommended to only enable MacType for small/middle sized font.
 
 ***
 Possible values:
