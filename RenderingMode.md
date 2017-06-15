@@ -23,6 +23,7 @@
      ClearType or grayscale depending on the text antialiasing mode.
 
 4 = DWRITE_RENDERING_MODE_NATURAL
+
      Specifies that antialiasing is performed in the horizontal direction. This rendering
      mode allows glyphs to be positioned with subpixel precision and is therefore suitable
      for natural (i.e., resolution-independent) layout. The antialiasing may be either
