@@ -23,5 +23,11 @@
   18. [[LcdFilter]]
   19. [[AntiAliasMode]]
 
+- DirectWrite section
+  1. [[RenderingMode]]
+  2. [[Contrast]]
+  3. [[ClearTypeLevel]]
+  4. [[GammaValue]]
+
 - Experimental section
   1. [[ClipBoxFix]]
