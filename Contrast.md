@@ -1,7 +1,7 @@
 * DirectWrite and GDI share the same gramma but settings are now separated.
 * This setting enhances the edge of font
 * if you tune it too high, you will get a colored edge. 
-* if you tune it too low, the font will become blur.
+* if you tune it too low, the font will become blury.
 
 Range:
 ***
