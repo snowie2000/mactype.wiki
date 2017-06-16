@@ -2,9 +2,13 @@
 * This setting enhances the edge of font
 * if you tune it too high, you will get a color edge. 
 * if you tune it too low, the font will become blur.
+
 Range:
 ***
+
 Min: 0.0625
+
 Max: 10.0
+
 ***
 Default: 1
