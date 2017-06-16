@@ -23,7 +23,7 @@
   18. [[LcdFilter]]
   19. [[AntiAliasMode]]
 
-- DirectWrite section
+- [[DirectWrite section]]
   1. [[RenderingMode]]
   2. [[Contrast]]
   3. [[ClearTypeLevel]]
