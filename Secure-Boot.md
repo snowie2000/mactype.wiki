@@ -10,11 +10,11 @@ However, AppInit_DLLs could also be used by malicious software, and for that rea
 So for this reason, if you want to have Secure Boot enabled, you'll need to select another mode for MacType. In addition it's probably a good idea for Secure Boot to be enabled for the average user if you can.
 
 ## Modes that work with Secure Boot on
-  - Service Mode (recommended)
+  - Service Mode* (recommended)
   - Tray Mode
   - Manual Mode
 
-(Note: Service Mode and Registry Mode give the same results in most cases)
+*Note: Service Mode and Registry Mode give the same results in most cases*
 
 ## Modes that will work with Secure Boot off
   - Any of the above, plus
