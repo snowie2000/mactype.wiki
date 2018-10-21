@@ -3,6 +3,7 @@
 ***
 ## Detailed descriptions of MacType profiles
 - General Section
+  1. [[Name]]
   1. [[HookChildProcesses]]
   2. [[HintingMode]]
   3. [[BoldWeight]]
@@ -22,6 +23,17 @@
   17. [[MaxHeight]]
   18. [[LcdFilter]]
   19. [[AntiAliasMode]]
+  20. [[UseMapping]]
+  21. [[TextTuning]]
+  22. [[TextTuningR]]
+  23. [[TextTuningG]]
+  24. [[TextTuningB]]
+  25. [[LoadOnDemand]]
+  26. [[CacheMaxFaces]]
+  27. [[CacheMaxSizes]]
+  28. [[CacheMaxBytes]]
+  29. [[EnableKerning]]
+  30. [[Shadow]]
 
 - [[DirectWrite section]]
   1. [[RenderingMode]]
@@ -31,3 +43,7 @@
 
 - Experimental section
   1. [[ClipBoxFix]]
+  2. [[ColorFont]]
+  3. [[InvertColor]]
+
+- [[UnloadDll]]
