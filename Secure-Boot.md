@@ -1,5 +1,5 @@
 ## About Secure Boot notes:
-Secure boot is a security standard developed by members of the PC industry to try and ensure software is trusted. Part of this standard ensures one piece of software can only interact with another piece of software in certain ways.
+Secure boot is a security standard developed that attempts to ensure the software on a PC can be trusted.
 
 Because of what it needs to do, MacType must interact with other software on a PC to change the font rendering of that software. There are several ways to achieve this. One method is what we call *Registry Mode*.
 
