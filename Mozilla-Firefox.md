@@ -1,4 +1,6 @@
-### Firefox:
+## About Mozilla Firefox and MacType
+Currently it's still possible to disable Firefox's Skia and Direct2D rendering, and use GDI and hence MacType. Here's how:
+
 To use GDI (and full MacType) in Firefox:
 1. In Firefox navigate to **about:config**
 2. Search for **azure**
