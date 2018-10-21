@@ -8,8 +8,8 @@ This wiki is in development. Please feel free to contribute or help with transla
   - [[Mozilla Firefox]]
   - [[Java apps]]
 
-## Windows version-specific notes
-  - [[Windows 10]]
+## Frequently asked questions
+  - [[Secure Boot]]
 
 ## Detailed descriptions of MacType profiles
 - General Section
