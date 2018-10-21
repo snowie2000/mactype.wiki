@@ -3,7 +3,7 @@ Secure boot is a security standard developed that attempts to ensure the softwar
 
 Because of what it needs to do, MacType must interact with other software on a PC to change the font rendering of that software. There are several ways to achieve this. One method is what we call *Registry Mode*.
 
-Registry Mode uses a registry string called AppInit_DLLs, which is called when any software loads on the PC. MacType adds itself to AppInit_DLLs, to incercept the API calls for software—thus changing the font rendering for that software. This is an accepted way of achieving this outcome—that's why AppInit_DLLs exists in the first place.
+Registry Mode uses a registry string called AppInit_DLLs, which is called when any software loads on the PC. In Registry Mode, MacType adds itself to AppInit_DLLs, to incercept the API calls for software and change its font rendering. This is an accepted way of achieving this outcome—that's why AppInit_DLLs exists in the first place.
 
 However, AppInit_DLLs could also be used by malicious software, and for that reason, [Secure Boot won't allow it](https://docs.microsoft.com/en-us/windows/desktop/dlls/secure-boot-and-appinit-dlls).
 
