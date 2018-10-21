@@ -7,7 +7,9 @@ Registry Mode uses a registry string called AppInit_DLLs, which is called when a
 
 However, AppInit_DLLs could also be used by malicious software, and for that reason, [Secure Boot won't allow it](https://docs.microsoft.com/en-us/windows/desktop/dlls/secure-boot-and-appinit-dlls).
 
-So for this reason, if you want to have Secure Boot enabled, you'll need to select another mode for MacType. In addition it's probably a good idea for Secure Boot to be enabled for the average user if you can.
+So for this reason, if you want to have Secure Boot enabled, you'll need to select another mode for MacType.
+
+In addition it's probably a good idea for Secure Boot to be enabled for the average user if you can.
 
 ## Modes that work with Secure Boot on
   - Service Mode* (recommended)
