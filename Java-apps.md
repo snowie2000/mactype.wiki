@@ -17,3 +17,5 @@ clipboxfix=1
 ```
 
 This makes MacType use Java-style clipboxes, and stops the weird rendering for those apps, without touching other apps that render fonts for modern computers. (Sorry Oracle—but get with the program.)
+
+For more information see [[ClipBoxFix]].
