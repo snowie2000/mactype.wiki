@@ -1,6 +1,16 @@
-# Welcome to the mactype wiki!
+# Welcome to the MacType wiki!
+
+This wiki is in development. Please feel free to contribute or help with translations. Thanks for your support! 😊
 
 ***
+## Known software conflicts and workaround
+  - [[Google Chrome]]
+  - [[Mozilla Firefox]]
+  - [[Java apps]]
+
+## Windows version-specific notes
+  - [[Windows 10]]
+
 ## Detailed descriptions of MacType profiles
 - General Section
   1. [[Name]]
