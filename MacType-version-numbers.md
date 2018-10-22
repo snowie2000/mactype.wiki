@@ -4,7 +4,7 @@ In the past the MacType version numbers have included the main version number, t
 We're simplifying this in an effort to make MacType more accessible to less technical users, and to new users of MacType.
 
 ## Future version numbers
-As of October 2018 we are switching to simpler version numbers. These will be in the format YYYY.P.
+As of October 2018 we are switching to simpler version numbers. These will be in the format YYYY.N.
 
 For example, the release we're working on at the time of writing this article is v1.2018.10.19-beta4. This is the first release for 2018, so its final release will be version 2018.1.
 
