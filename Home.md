@@ -10,6 +10,7 @@ This wiki is in development. Please feel free to contribute or help with transla
 
 ## Frequently asked questions
   - [[Secure Boot]]
+  - [[MacType version numbers]]
 
 ## Detailed descriptions of MacType profiles
 - General Section
