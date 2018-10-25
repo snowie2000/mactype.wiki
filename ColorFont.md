@@ -18,7 +18,7 @@ This is what you normally see:
 And this is what you're expected to see:
 ![default](https://user-images.githubusercontent.com/11767189/47262579-d55a4c00-d51e-11e8-8e5d-5d321670d54d.png)
 
-Try the following emojis yourself.
+Try the following emojis yourself: 
 😫 😩 😤 😮 😱 😨 😰 😯 😦 😧 😢 😥 😪 😓 😭 😵 😲
 
 It should work across all supported Windows versions.
