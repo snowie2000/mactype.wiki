@@ -3,7 +3,7 @@ What's it mean when HintingMode = 3 and AntiAliasMode = 4?
 ```
 ; Auto light-way hinting
 HintingMode = 3
-;Light+LCD (RGB) antialiasing
+; Light+LCD (RGB) antialiasing
 AntiAliasMode = 4
 ```
 
