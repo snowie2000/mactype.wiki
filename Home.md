@@ -47,6 +47,12 @@ This wiki is in development. Please feel free to contribute or help with transla
   29. [[EnableKerning]]
   30. [[Shadow]]
 
+- [[Preview section]]
+  1. [[Font]]
+  2. [[Color]]
+  2. [[Text]]
+  2. [[Size]]
+
 - [[DirectWrite section]]
   1. [[RenderingMode]]
   2. [[Contrast]]
