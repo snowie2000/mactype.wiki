@@ -4,4 +4,4 @@ Give your profile a name. This will appear in MacType Wizard, and MacTray. For e
 Name=Awesome Profile
 ```
 
-_See also_ [Text]
+_See also_ [[Text]]
