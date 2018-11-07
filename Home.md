@@ -3,7 +3,7 @@
 This wiki is in development. Please feel free to contribute or help with translations. Thanks for your support! 😊
 
 ***
-## Known software conflicts and workaround
+## Known software conflicts and workarounds
   - [[Google Chrome]]
   - [[Mozilla Firefox]]
   - [[Java apps]]
