@@ -1,7 +1,7 @@
 * DirectWrite and GDI share the same gamma but settings are now separated
-* This setting enhances the edge of font
-* if you tune it too high, you will get a colored edge. 
-* if you tune it too low, the font will become blurry.
+* This setting changes the contrast of the whole font, not just the edges
+* Higher settings make fonts sharper with lighter stroke weight, and tuning too high can lead to colored font edges
+* Lower settings can make fonts less sharp (depending on other settings especially [[GammaValue]]), and with darker stroke weight
 
 Range:
 ***
