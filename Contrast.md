@@ -5,6 +5,9 @@ DirectWrite and GDI contrast can now be modified separately. This setting change
 
 Example use:
 ```
+[General]
+Contrast=1.2
+
 [DirectWrite]
 Contrast=1.8
 ```
