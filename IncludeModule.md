@@ -1,4 +1,4 @@
-A list of execute filenames which MacType will apply to.
+A list of executable filenames which MacType will apply to.
 
 To activate this list, option [[UseInclude]] has to be set.
 
