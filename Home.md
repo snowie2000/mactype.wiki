@@ -46,6 +46,7 @@ This wiki is in development. Please feel free to contribute or help with transla
   28. [[CacheMaxBytes]]
   29. [[EnableKerning]]
   30. [[Shadow]]
+  31. [[UseInclude]]
 
 - [[Preview section]]
   1. [[Font]]
