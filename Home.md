@@ -66,3 +66,5 @@ This wiki is in development. Please feel free to contribute or help with transla
   3. [[InvertColor]]
 
 - [[UnloadDll]]
+- [[ExcludeModule]]
+- [[IncludeModule]]
