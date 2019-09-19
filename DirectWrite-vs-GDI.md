@@ -1,3 +1,7 @@
+First of all, the most important difference. Text rendered with GDI is smooth, as the gamma is correct. Text rendered with DirectWrite is unsmooth due to incorrect gamma.
+
+![.](https://i.imgur.com/LKGq6p4.png)
+
 ## About GDI font rendering
 For many years GDI was the only font engine in Windows. In January 2000, Microsoft extended GDI to take advantage of LCD screens. This extension was called ClearType – a form of sub-pixel positioning and anti-aliasing – to the font engine, and that gave people some limited options to tweak fonts to their liking as LCDs became more popular.
 
