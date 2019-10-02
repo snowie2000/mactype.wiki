@@ -1,4 +1,6 @@
 ## About Google Chrome and MacType
+Note: MacType will work with Chrome in DirectWrite mode without using the below. However DirectWrite font rendering isn't as configurable as MacType GDI, which replaces GDI with the FreeType rendering engine from Linux. To use GDI rendering with Chrome (or a Chrome alternative), read on...
+
 Unfortunately there is no known way to disable [[DirectWrite]] since Google Chrome version 51, or many other apps that use the Chromium engine (e.g. Electron apps like Slack, Spotify, Atom, etc.). Fortunately [CentBrowser](https://www.centbrowser.com/), a fork of Chrome, has kept GDI font rendering, so works perfectly with MacType. GDI support – and hence MacType – can still be enabled in Chromium, but many developers seem to be choosing to disable it.
 
 For more information on what we think about this topic, read our article on [[DirectWrite vs GDI]].
