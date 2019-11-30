@@ -1,19 +1,19 @@
-# Welcome to the MacType wiki!
+## MacType Wiki
 
-***
-## [[Home]]
 
-## Known software conflicts + workarounds
+### [[Home]]
+
+### Known software conflicts + workarounds
   - [[Google Chrome]]
   - [[Mozilla Firefox]]
   - [[Java apps]]
 
-## FAQs
+### FAQs
   - [[Secure Boot]]
   - [[MacType version numbers]]
   - [[FreeType settings for AntiAliasMode=4 with HintingMode=3]]
 
-## MacType options
+### MacType options
 - General Section
   1. [[Name]]
   1. [[HookChildProcesses]]
