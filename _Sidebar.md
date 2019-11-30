@@ -14,7 +14,7 @@
   - [[FreeType settings for AntiAliasMode=4 with HintingMode=3]]
 
 ### MacType options
-- General Section
+#### General Section
   1. [[Name]]
   1. [[HookChildProcesses]]
   2. [[HintingMode]]
@@ -48,25 +48,25 @@
   30. [[Shadow]]
   31. [[UseInclude]]
 
-- [[Preview section]]
+#### [[Preview section]]
   1. [[Font]]
   2. [[Color]]
   2. [[Text]]
   2. [[Size]]
 
-- [[DirectWrite section]]
+#### [[DirectWrite section]]
   1. [[RenderingMode]]
   2. [[Contrast]]
   3. [[ClearTypeLevel]]
   4. [[GammaValue]]
 
-- [[Include section]]
+#### [[Include section]]
 
-- Experimental section
+#### Experimental section
   1. [[ClipBoxFix]]
   2. [[ColorFont]]
   3. [[InvertColor]]
 
-- [[UnloadDll]]
-- [[ExcludeModule]]
-- [[IncludeModule]]
+#### [[UnloadDll]]
+#### [[ExcludeModule]]
+#### [[IncludeModule]]
