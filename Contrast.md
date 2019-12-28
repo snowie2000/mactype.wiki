@@ -5,8 +5,7 @@ In GDI:
 * Lower settings make for more gray pixels
 
 In DW:
-* Higher settings make fonts more distorted with darker stroke weight
-* Lower settings can make fonts smoother (depending on other settings especially [[GammaValue]]), and with lighter stroke weight
+Unknown effect
 
 Example use:
 ```
