@@ -12,6 +12,21 @@ If you'd like to see the official Google Chrome support MacType, please let the 
 
 According to Google, these seem to be the official ways to give product feedback. It looks noisy in there though, so please take time to give *your* feedback to help get the message through.
 
+***
+## Workaround for Chrome 78+
+
+Starting from Chrome 78, Chrome began to block third-party DLLs from injection. But they provided a way to disable the protection either from the command line or by policy.
+
+### Commandline
+Append `--disable-features=RendererCodeIntegrity` to the Chrome shortcut. Which means only chrome instances started from this shortcut is exempted.
+
+### Policy (Thanks to [kcohar](https://github.com/snowie2000/mactype/issues/597#issuecomment-594353116))
+insert the DWORD "RendererCodeIntegrityEnabled" with a value of 0 into
+- HKLM\Software\Policies\Chromium, for Chromium
+- HKLM\Software\Policies\Google\Chrome, for Chrome
+
+***
+
 ## Workaround: CentBrowser
 CentBrowser is a fork of Chrome. You can use CentBrowser exactly as you would Chrome, including extensions, and Chrome sign-in.
 
