@@ -25,7 +25,7 @@ insert the DWORD "RendererCodeIntegrityEnabled" with a value of 0 into
 - HKLM\Software\Policies\Chromium, for Chromium
 - HKLM\Software\Policies\Google\Chrome, for Chrome
 - HKLM\Software\Policies\BraveSoftware\Brave, for Brave
-- HKLM\Software\Policies\BraveSoftware\Edge, for new Edge
+- HKLM\Software\Policies\Microsoft\Edge, for new Edge
 
 ***
 
