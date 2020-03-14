@@ -18,7 +18,7 @@ According to Google, these seem to be the official ways to give product feedback
 Starting from Chrome 78, Chrome began to block third-party DLLs from injection. But they provided a way to disable the protection either from the command line or by policy.
 
 ### Commandline
-Append `--disable-features=RendererCodeIntegrity` to the Chrome shortcut. Which means only chrome instances started from this shortcut is exempted.
+Append `--disable-features=RendererCodeIntegrity` to the Chrome shortcut. Which means only Chrome instances started from this shortcut is exempted.
 
 ### Policy (Thanks to [kcohar](https://github.com/snowie2000/mactype/issues/597#issuecomment-594353116))
 insert the DWORD "RendererCodeIntegrityEnabled" with a value of 0 into
@@ -29,7 +29,7 @@ insert the DWORD "RendererCodeIntegrityEnabled" with a value of 0 into
 
 ***
 
-## Workaround: CentBrowser
+## Workaround: CentBrowser in GDI mode
 CentBrowser is a fork of Chrome. You can use CentBrowser exactly as you would Chrome, including extensions, and Chrome sign-in.
 
 To try it:
@@ -39,3 +39,11 @@ To try it:
 4. Set it to **disabled**
 ![image](https://user-images.githubusercontent.com/3295286/46008845-0badd280-c0fd-11e8-9eee-42c7237d9ab8.png)
 5. Click **Restart Now** for changes to take effect. Fonts should now be rendered with MacType
+
+### CentBrowser 4.2.7.116+ in DirectWrite mode
+Append `--disable-features=RendererCodeIntegrity` to the Cent Browser shortcut. Which means only Cent Browser instances started from this shortcut is exempted.
+
+### Policy (Thanks to [kcohar](https://github.com/snowie2000/mactype/issues/597#issuecomment-594353116))
+It appears CentBrowser also reads the HKLM\Software\Policies\Google\Chrome registry key:
+insert the DWORD "RendererCodeIntegrityEnabled" with a value of 0 into
+- HKLM\Software\Policies\Google\Chrome, for Cent Browser
