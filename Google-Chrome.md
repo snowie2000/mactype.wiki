@@ -40,7 +40,7 @@ To try it:
 ![image](https://user-images.githubusercontent.com/3295286/46008845-0badd280-c0fd-11e8-9eee-42c7237d9ab8.png)
 5. Click **Restart Now** for changes to take effect. Fonts should now be rendered with MacType
 
-### CentBrowser 4.2.7.116+ in DirectWrite mode
+### CentBrowser 4.2.7.116+ (beta) in DirectWrite mode
 Append `--disable-features=RendererCodeIntegrity` to the Cent Browser shortcut. Which means only Cent Browser instances started from this shortcut is exempted.
 
 ### Policy (Thanks to [kcohar](https://github.com/snowie2000/mactype/issues/597#issuecomment-594353116))
