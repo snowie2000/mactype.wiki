@@ -61,6 +61,7 @@ This wiki is in development. Please feel free to contribute or help with transla
   4. [[GammaValue]]
 
 - [[Include section]]
+- [[Exclude section]]
 
 - Experimental section
   1. [[ClipBoxFix]]
