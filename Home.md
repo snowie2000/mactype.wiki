@@ -13,6 +13,9 @@ This wiki is in development. Please feel free to contribute or help with transla
   - [[MacType version numbers]]
   - [[FreeType settings for AntiAliasMode=4 with HintingMode=3]]
 
+## Per-executable basis configure
+ [[The @ grammar]]
+
 ## Detailed descriptions of MacType profiles
 - General Section
   1. [[Name]]
