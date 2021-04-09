@@ -30,7 +30,7 @@ RenderWeight=2
 ```
 
 # Limitation
-The @ grammar works on almost all the sections except
+The @ grammar works on almost all the sections except for
 ```
 UnloadDll
 
