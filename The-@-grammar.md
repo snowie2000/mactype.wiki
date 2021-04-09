@@ -18,7 +18,7 @@ RenderWeight=1.4
 [General@notepad.exe]
 RenderWeight=2
 ```
-For `notepad.exe`, it behaves exactly with a profile like
+For `notepad.exe`, it behaves exactly like a profile as
 ```
 [General]
 Name=Default
