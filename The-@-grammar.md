@@ -26,7 +26,7 @@ HookChildProcesses=1
 HintingMode=1
 AntiAliasMode=4
 NormalWeight=16
-RenderWeight=2 ;<-- what has only been changed.
+RenderWeight=2 
 ```
 
 # Limitation
