@@ -66,6 +66,7 @@
   1. [[ClipBoxFix]]
   2. [[ColorFont]]
   3. [[InvertColor]]
+  4. [[ArmBreaker]]
 
 #### [[UnloadDll]]
 #### [[ExcludeModule]]
