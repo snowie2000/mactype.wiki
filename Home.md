@@ -70,6 +70,7 @@ This wiki is in development. Please feel free to contribute or help with transla
   1. [[ClipBoxFix]]
   2. [[ColorFont]]
   3. [[InvertColor]]
+  4. [[ArmBreaker]]
 
 - [[UnloadDll]]
 - [[ExcludeModule]]
