@@ -8,11 +8,11 @@ From version 2021.1-RC1, the registry mode was removed from the wizard to preven
 1. Press Win+Pause to open the system property dialog.
 
 2. Select "Advanced system settings" on the left pane.
-
+![image](https://github.com/snowie2000/mactype-wiki-assets/blob/master/step1.png)
 3. Click "Environment variables" 
 
 4. Edit the variable "Path" (case insensitive) in the system variable group, add a new line and fill in it with the absolute folder path of your mactype installation. For example "C:\Program Files\Mactype". 
-
+![image](https://github.com/snowie2000/mactype-wiki-assets/blob/master/step2.png)
 5. Click "ok" all the way to save your changes. You can verify if you've done it right by opening a "Run" dialog and typing in "macwiz.exe". The mactype wizard window should pop up instead of an error message telling you that Windows can't find it.
 
 ### The shortcut way
@@ -59,6 +59,8 @@ Restart and it's done.
 
 5. Do the same thing as step3, but this time, use `MacType.dll` instead of `MacType64.dll` for the `AppInit_DLLs` key.
 
+This should be what the final result looks like:
+![image](https://github.com/snowie2000/mactype-wiki-assets/blob/master/regedit.png)
 restart and it's done again~
 
 ## Removal
