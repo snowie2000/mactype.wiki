@@ -7,7 +7,8 @@ This option allows MacType to intercept process creation and downgrade some of t
 - 2, downgrade dynamic code generation restrictions. Chrome, ProcessHacker, and some other apps need this to work.
 
 ## Suggestions
-Please enable this option per executable so it does not affect system security too severely.
+~~Please enable this option per executable so it does not affect system security too severely.~~ (As of RC1, per executable armbreaker hasn't been implemented)
+
 Softwares can also use registry to apply mitigation policy to them before they are launched, which can't be intercepted and has to be removed manually from registry (or from group policy editor)
 
 The registry path for mitigation policy is `SOFTWARE\Policies\Microsoft\Windows NT\MitigationOptions\ProcessMitigationOptions` under HKEY_LOCAL_MACHINE or HKEY_CURRENT_USER
