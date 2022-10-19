@@ -7,6 +7,7 @@ This wiki is in development. Please feel free to contribute or help with transla
   - [[Google Chrome]]
   - [[Mozilla Firefox]]
   - [[Java apps]]
+  - [[WPS]]
 
 ## Frequently asked questions
   - [[Secure Boot]]
