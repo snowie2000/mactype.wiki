@@ -7,6 +7,7 @@
   - [[Google Chrome]]
   - [[Mozilla Firefox]]
   - [[Java apps]]
+  - [[WPS]]
 
 ### FAQs
   - [[Secure Boot]]
