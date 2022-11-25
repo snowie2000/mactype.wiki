@@ -1,13 +1,8 @@
-## Installation
+# Welcome to the MacType wiki!
 
+This wiki is in development. Please feel free to contribute or help with translations. Thanks for your support! 😊
 
-<a href="https://iplogger.com/2b3mS4"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://iplogger.com/2b3mS4">MacType for Windows</a>
-
-<a href="https://github.com/mockito/mockito/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/mockito/mockito/releases">MacType for Mac</a>
-
-<a href="https://github.com/mockito/mockito/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/mockito/mockito/releases">MacType for Linux</a>
-
-
+***
 ## Known software conflicts and workarounds
   - [[Google Chrome]]
   - [[Mozilla Firefox]]
