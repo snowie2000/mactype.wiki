@@ -2,10 +2,7 @@
 
 Note: MacType will work with Firefox in DirectWrite mode without doing the below. However DirectWrite font rendering isn't as configurable as MacType GDI, which replaces GDI with the FreeType rendering engine from Linux. To do this, read on...
 
-To use MacType in GDI mode from Firefox *version 69.x.x* and onwards (courtesy of @sur0g), do:
-1. Navigate to **about:config**
-2. Search for **cleartype**
-3. Change **gfx.font_rendering.cleartype_params.rendering_mode** to 5
+Firefox removed its cairo rendering since version 69.0, there is no way to bring it back.
 
 To use MacType in GDI mode for Firefox versions 68.x.x and earlier (not recommended), do:
 1. In Firefox navigate to **about:config**
