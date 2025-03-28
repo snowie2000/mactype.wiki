@@ -17,6 +17,12 @@ According to Google, these seem to be the official ways to give product feedback
 
 Starting from Chrome 78, Chrome began to block third-party DLLs from injection. But they provided a way to disable the protection either from the command line or by policy.
 
+Starting from MacType 2021.1-RC1, you can use `ArmBreaker` to disable RendererCodeIntegrity without modifying the registry or changing the command line.
+
+Starting from MacType 2025.1.17, you can use `ArmBreaker@chrome.exe` (per-app config) to do the same thing without affecting other apps.
+
+However, the old method still works in some cases, and it doesn't hurt to try.
+
 ### Commandline
 Append `--disable-features=RendererCodeIntegrity` to the Chrome shortcut. Which means only Chrome instances started from this shortcut is exempted.
 
